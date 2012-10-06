@@ -8,3 +8,5 @@
 /dist
 .DS_Store
 /tags
+config.bat
+node_modules
